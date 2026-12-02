@@ -68,6 +68,8 @@ helm install pg bitnami/postgresql \
   --set primary.extendedConfiguration="timezone = 'UTC'" \
   --wait --timeout=5m
 
+# LOCAL EXAMPLE ONLY, NOT FOR PRODUCTION. SERVER_AUTH_SET_EMAIL_VERIFIED=t marks
+# every signup as verified without proof. Never set it on a reachable install.
 # Pre-create the hatchet-config Secret. The chart's setup Job will UPDATE this
 # Secret in-place with the generated cookie/encryption keys via hatchet-admin.
 kubectl create secret generic hatchet-config \
