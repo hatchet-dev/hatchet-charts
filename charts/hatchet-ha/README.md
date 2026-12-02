@@ -69,7 +69,7 @@ Inherited by all backend services (`api`, `grpc`, `controllers`, `scheduler`).
 | `sharedConfig.serverUrl` | string | `"http://localhost:8080"` | Public server URL. |
 | `sharedConfig.serverAuthCookieDomain` | string | `"localhost:8080"` | Domain for the auth cookie. |
 | `sharedConfig.serverAuthCookieInsecure` | string | `"t"` | Allow cookies to be set over http. |
-| `sharedConfig.serverAuthSetEmailVerified` | string | `"t"` | Automatically set `email_verified` for all users. |
+| `sharedConfig.serverAuthSetEmailVerified` | string | `"f"` | Marks every signup as verified without proof when `"t"`. Local testing only, never on a reachable install. |
 | `sharedConfig.serverAuthBasicAuthEnabled` | string | `"t"` | Allow login via basic auth (email/password). |
 | `sharedConfig.grpcBroadcastAddress` | string | `"localhost:7070"` | gRPC server endpoint exposed via the `grpc` service. |
 | `sharedConfig.grpcInsecure` | string | `"t"` | Allow gRPC to be served over http. |

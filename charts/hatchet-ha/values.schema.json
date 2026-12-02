@@ -50,7 +50,7 @@
         "serverUrl": { "type": "string", "description": "Public server URL." },
         "serverAuthCookieDomain": { "type": "string", "description": "Domain for the auth cookie." },
         "serverAuthCookieInsecure": { "type": "string", "description": "Allow cookies over http (\"t\"/\"f\")." },
-        "serverAuthSetEmailVerified": { "type": "string", "description": "Auto-verify user emails (\"t\"/\"f\")." },
+        "serverAuthSetEmailVerified": { "type": "string", "description": "Auto-verify user emails (\"t\"/\"f\"). Local testing only, never \"t\" on a reachable install." },
         "serverAuthBasicAuthEnabled": { "type": "string", "description": "Enable email/password login (\"t\"/\"f\")." },
         "grpcBroadcastAddress": { "type": "string", "description": "gRPC server endpoint." },
         "grpcInsecure": { "type": "string", "description": "Serve gRPC over http (\"t\"/\"f\")." },

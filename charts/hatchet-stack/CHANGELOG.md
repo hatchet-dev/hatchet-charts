@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.23.0] - 2026-11-30
+
+- **Breaking.** `sharedConfig.serverAuthSetEmailVerified` now defaults to `"f"`. The old default marked every signup as verified without proof, which lets anyone who can reach the signup page claim an email address they do not own. New email and password signups are blocked with a verify-your-email error. The seeded admin and Google or GitHub logins are unaffected. Set it to `"t"` only for local testing.
+
 ## [0.22.0] - 2026-11-23
 
 - Update the default Hatchet image to [`v0.120.24`](https://github.com/hatchet-dev/hatchet/releases/tag/v0.120.24).
