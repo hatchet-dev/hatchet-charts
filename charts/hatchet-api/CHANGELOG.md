@@ -7,6 +7,42 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.22.0] - 2026-11-23
+
+- Update the default Hatchet image to [`v0.120.24`](https://github.com/hatchet-dev/hatchet/releases/tag/v0.120.24) for the API, setup, migration and seed Jobs.
+
+## [0.21.1] - 2026-11-12
+
+- Remove the `SYS_PTRACE` capability and `shareProcessNamespace` from the setup, migration, seed and worker-token Job containers. They were only needed to stop a Cloud SQL proxy sidecar that these Jobs no longer run, and they blocked clusters enforcing the Pod Security `baseline` profile or running Falco.
+
+## [0.21.0] - 2026-10-26
+
+- Update the default Hatchet image to [`v0.114.2`](https://github.com/hatchet-dev/hatchet/releases/tag/v0.114.2) for the API, setup, migration and seed Jobs.
+
+## [0.20.0] - 2026-10-09
+
+- Update the default Hatchet image to [`v0.110.5`](https://github.com/hatchet-dev/hatchet/releases/tag/v0.110.5) for the API, setup, migration and seed Jobs.
+
+## [0.19.0] - 2026-09-15
+
+- Update the default Hatchet image to [`v0.107.0`](https://github.com/hatchet-dev/hatchet/releases/tag/v0.107.0) for the API, setup, migration and seed Jobs.
+
+## [0.18.0] - 2026-09-08
+
+- Update the default Hatchet image to [`v0.106.5`](https://github.com/hatchet-dev/hatchet/releases/tag/v0.106.5) for the API, setup, migration and seed Jobs.
+
+## [0.17.0] - 2026-08-31
+
+- Update the default Hatchet image to [`v0.105.16`](https://github.com/hatchet-dev/hatchet/releases/tag/v0.105.16) for the API, setup, migration and seed Jobs.
+
+## [0.16.0] - 2026-08-25
+
+- Update the default Hatchet image to [`v0.105.2`](https://github.com/hatchet-dev/hatchet/releases/tag/v0.105.2) for the API, setup, migration and seed Jobs.
+
+## [0.15.0] - 2026-08-17
+
+- Update the default Hatchet image to [`v0.101.27`](https://github.com/hatchet-dev/hatchet/releases/tag/v0.101.27) for the API, setup, migration and seed Jobs.
+
 ## [0.14.0] - 2026-08-04
 
 - Update the default Hatchet image to [`v0.98.9`](https://github.com/hatchet-dev/hatchet/releases/tag/v0.98.9) for the API, setup, migration and seed Jobs.
@@ -121,7 +157,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.1.0] - 2024-02-21
 
-[Unreleased]: https://github.com/hatchet-dev/hatchet-charts/compare/hatchet-api-0.14.0...HEAD
+[Unreleased]: https://github.com/hatchet-dev/hatchet-charts/compare/hatchet-api-0.22.0...HEAD
+[0.22.0]: https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-api-0.22.0
+[0.21.1]: https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-api-0.21.1
+[0.21.0]: https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-api-0.21.0
+[0.20.0]: https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-api-0.20.0
+[0.19.0]: https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-api-0.19.0
+[0.18.0]: https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-api-0.18.0
+[0.17.0]: https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-api-0.17.0
+[0.16.0]: https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-api-0.16.0
+[0.15.0]: https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-api-0.15.0
 [0.14.0]: https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-api-0.14.0
 [0.13.3]: https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-api-0.13.3
 [0.13.2]: https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-api-0.13.2

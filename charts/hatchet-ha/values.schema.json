@@ -85,7 +85,7 @@
         },
         "serverAuthSetEmailVerified": {
           "type": "string",
-          "description": "Auto-verify user emails (\"t\"/\"f\")."
+          "description": "Auto-verify user emails (\"t\"/\"f\"). Local testing only, never \"t\" on a reachable install."
         },
         "serverAuthBasicAuthEnabled": {
           "type": "string",
