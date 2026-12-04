@@ -25,7 +25,7 @@ fi
 RELEASE_TAG="$RAW_TAG"
 
 # The chart version is independent of the Hatchet app version and is bumped by
-# one minor for every release (e.g. 0.11.0 -> 0.12.0).
+# one minor for every release (e.g. 1.0.0 -> 1.1.0).
 CURRENT_VERSION=$(grep -m1 '^version:' charts/hatchet-stack/Chart.yaml | awk '{print $2}' | tr -d '"')
 if ! echo "$CURRENT_VERSION" | grep -qE '^[0-9]+\.[0-9]+\.[0-9]+$'; then
   echo "Could not parse current chart version: '$CURRENT_VERSION'" >&2
