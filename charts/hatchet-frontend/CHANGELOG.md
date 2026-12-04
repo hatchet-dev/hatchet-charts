@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-04
+
+- Version aligned with the `1.0.0` release of `hatchet-stack` and `hatchet-ha`. This chart has no functional changes since `0.22.0`.
+
 ## [0.22.0] - 2026-11-23
 
 - Update the default Hatchet image to [`v0.120.24`](https://github.com/hatchet-dev/hatchet/releases/tag/v0.120.24).

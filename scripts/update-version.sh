@@ -75,11 +75,11 @@ function update_chart_versions() {
 function show_usage() {
   echo "Usage:"
   echo "  $0 image-tags <version>    # Update image tags (e.g., v0.74.14)"
-  echo "  $0 chart-versions <version> # Update chart versions (e.g., 0.10.0)"
+  echo "  $0 chart-versions <version> # Update chart versions (e.g., 1.1.0)"
   echo ""
   echo "Examples:"
   echo "  $0 image-tags v0.72.0      # Updates all image tags to v0.72.0"
-  echo "  $0 chart-versions 0.10.0   # Updates all chart versions to 0.10.0"
+  echo "  $0 chart-versions 1.1.0   # Updates all chart versions to 1.1.0"
 }
 
 # Main script logic
