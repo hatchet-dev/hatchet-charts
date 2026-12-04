@@ -1,3 +1,32 @@
+{{- define "hatchet.postgresSpec" -}}
+instances: {{ .Values.postgres.instances }}
+imageName: {{ .Values.postgres.image }}
+bootstrap:
+  initdb:
+    database: {{ .Values.postgres.auth.database }}
+    owner: {{ .Values.postgres.auth.username }}
+    secret:
+      name: {{ .Release.Name }}-postgres-app
+{{- with .Values.postgres.initExtensions }}
+    postInitApplicationSQL:
+{{ toYaml . | indent 6 }}
+{{- end }}
+postgresql:
+  parameters:
+    timezone: "UTC"
+{{- with .Values.postgres.parameters }}
+{{ toYaml . | indent 4 }}
+{{- end }}
+storage:
+  size: {{ .Values.postgres.storage.size }}
+{{- with .Values.postgres.storage.storageClass }}
+  storageClass: {{ . }}
+{{- end }}
+{{- with .Values.postgres.resources }}
+resources:
+{{ toYaml . | indent 2 }}
+{{- end }}
+{{- end }}
 {{- if .Values.postgres.enabled }}
 apiVersion: v1
 kind: Secret
@@ -15,34 +44,5 @@ metadata:
   labels:
 {{- include "hatchet.labels" . | nindent 4 }}
 spec:
-  instances: {{ .Values.postgres.instances }}
-  imageName: {{ .Values.postgres.image }}
-  bootstrap:
-    initdb:
-      database: {{ .Values.postgres.auth.database }}
-      owner: {{ .Values.postgres.auth.username }}
-      secret:
-        name: {{ .Release.Name }}-postgres-app
-{{- with .Values.postgres.initExtensions }}
-      postInitApplicationSQL:
-{{ toYaml . | indent 8 }}
-{{- end }}
-  postgresql:
-    parameters:
-      timezone: "UTC"
-{{- with .Values.postgres.parameters }}
-{{ toYaml . | indent 6 }}
-{{- end }}
-  storage:
-    size: {{ .Values.postgres.storage.size }}
-{{- with .Values.postgres.storage.storageClass }}
-    storageClass: {{ . }}
-{{- end }}
-{{- with .Values.postgres.resources }}
-  resources:
-{{ toYaml . | indent 4 }}
-{{- end }}
-{{- with .Values.postgres.extraSpec }}
-{{ toYaml . | indent 2 }}
-{{- end }}
+{{ mergeOverwrite (include "hatchet.postgresSpec" . | fromYaml) (.Values.postgres.extraSpec | default dict) | toYaml | indent 2 }}
 {{- end }}

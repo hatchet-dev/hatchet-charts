@@ -1,3 +1,16 @@
+{{- define "hatchet.rabbitmqSpec" -}}
+replicas: {{ .Values.rabbitmq.replicas }}
+image: {{ .Values.rabbitmq.image }}
+persistence:
+  storage: {{ .Values.rabbitmq.persistence.storage }}
+{{- with .Values.rabbitmq.persistence.storageClassName }}
+  storageClassName: {{ . }}
+{{- end }}
+{{- with .Values.rabbitmq.resources }}
+resources:
+{{ toYaml . | indent 2 }}
+{{- end }}
+{{- end }}
 {{- if .Values.rabbitmq.enabled }}
 apiVersion: v1
 kind: Secret
@@ -22,18 +35,5 @@ metadata:
   labels:
 {{- include "hatchet.labels" . | nindent 4 }}
 spec:
-  replicas: {{ .Values.rabbitmq.replicas }}
-  image: {{ .Values.rabbitmq.image }}
-  persistence:
-    storage: {{ .Values.rabbitmq.persistence.storage }}
-{{- with .Values.rabbitmq.persistence.storageClassName }}
-    storageClassName: {{ . }}
-{{- end }}
-{{- with .Values.rabbitmq.resources }}
-  resources:
-{{ toYaml . | indent 4 }}
-{{- end }}
-{{- with .Values.rabbitmq.extraSpec }}
-{{ toYaml . | indent 2 }}
-{{- end }}
+{{ mergeOverwrite (include "hatchet.rabbitmqSpec" . | fromYaml) (.Values.rabbitmq.extraSpec | default dict) | toYaml | indent 2 }}
 {{- end }}
