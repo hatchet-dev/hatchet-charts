@@ -1,24 +1,24 @@
 dependencies:
 - name: hatchet-api
   repository: file://../hatchet-api
-  version: 0.22.0
+  version: 0.24.0
 - name: hatchet-api
   repository: file://../hatchet-api
-  version: 0.22.0
+  version: 0.24.0
 - name: hatchet-api
   repository: file://../hatchet-api
-  version: 0.22.0
+  version: 0.24.0
 - name: hatchet-api
   repository: file://../hatchet-api
-  version: 0.22.0
+  version: 0.24.0
 - name: hatchet-frontend
   repository: file://../hatchet-frontend
-  version: 0.22.0
+  version: 0.24.0
 - name: postgresql
   repository: https://charts.bitnami.com/bitnami
   version: 16.7.27
 - name: rabbitmq
   repository: https://charts.bitnami.com/bitnami
   version: 16.0.14
-digest: sha256:3e4c0b015c408837a3df27fa947370becb934706e1a6af5e036f7925286cfc53
-generated: "2026-11-23T17:44:02.428112481Z"
+digest: sha256:51b0f6b08603ffdbc2334080e6e31cd997ddeacf9815b1386f4f6d1d209e1ee0
+generated: "2026-12-07T20:50:08.943835074Z"
