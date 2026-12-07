@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.24.0] - 2026-12-07
+
+- Update the default Hatchet image to [`v0.123.4`](https://github.com/hatchet-dev/hatchet/releases/tag/v0.123.4).
+
 ## [0.22.0] - 2026-11-23
 
 - Update the default Hatchet image to [`v0.120.24`](https://github.com/hatchet-dev/hatchet/releases/tag/v0.120.24).
@@ -142,7 +146,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.1.0] - 2024-02-21
 
-[Unreleased]: https://github.com/hatchet-dev/hatchet-charts/compare/hatchet-frontend-0.22.0...HEAD
+[Unreleased]: https://github.com/hatchet-dev/hatchet-charts/compare/hatchet-frontend-0.24.0...HEAD
+[0.24.0]: https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-frontend-0.24.0
 [0.22.0]: https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-frontend-0.22.0
 [0.21.0]: https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-frontend-0.21.0
 [0.20.0]: https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-frontend-0.20.0

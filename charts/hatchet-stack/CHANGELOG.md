@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.24.0] - 2026-12-07
+
+- Update the default Hatchet image to [`v0.123.4`](https://github.com/hatchet-dev/hatchet/releases/tag/v0.123.4).
+- Bump the bundled `hatchet-api` and `hatchet-frontend` subcharts to `0.24.0`.
+
 ## [0.23.0] - 2026-11-30
 
 - **Breaking.** `sharedConfig.serverAuthSetEmailVerified` now defaults to `"f"`. The old default marked every signup as verified without proof, which lets anyone who can reach the signup page claim an email address they do not own. New email and password signups are blocked with a verify-your-email error. The seeded admin and Google or GitHub logins are unaffected. Set it to `"t"` only for local testing.
@@ -171,7 +176,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.1.0] - 2024-02-21
 
-[Unreleased]: https://github.com/hatchet-dev/hatchet-charts/compare/hatchet-stack-0.22.0...HEAD
+[Unreleased]: https://github.com/hatchet-dev/hatchet-charts/compare/hatchet-stack-0.24.0...HEAD
+[0.24.0]: https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-stack-0.24.0
+[0.23.0]: https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-stack-0.23.0
 [0.22.0]: https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-stack-0.22.0
 [0.21.1]: https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-stack-0.21.1
 [0.21.0]: https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-stack-0.21.0
