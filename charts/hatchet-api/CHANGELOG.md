@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.24.1] - 2026-12-10
+
+- Add `setupJob.annotations` and `workerTokenJob.annotations`, rendered on each Job's metadata. The Jobs get a random name on each render, so Argo CD sees a new Job every time and reports OutOfSync. Annotations let them run as Argo CD hooks. Defaults to `{}`, so existing releases are unchanged.
+
 ## [0.24.0] - 2026-12-07
 
 - Update the default Hatchet image to [`v0.123.4`](https://github.com/hatchet-dev/hatchet/releases/tag/v0.123.4) for the API, setup, migration and seed Jobs.
@@ -161,7 +165,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.1.0] - 2024-02-21
 
-[Unreleased]: https://github.com/hatchet-dev/hatchet-charts/compare/hatchet-api-0.24.0...HEAD
+[Unreleased]: https://github.com/hatchet-dev/hatchet-charts/compare/hatchet-api-0.24.1...HEAD
+[0.24.1]: https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-api-0.24.1
 [0.24.0]: https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-api-0.24.0
 [0.22.0]: https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-api-0.22.0
 [0.21.1]: https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-api-0.21.1
