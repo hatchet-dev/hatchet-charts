@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.24.1] - 2026-12-10
+
+- Bump the bundled `hatchet-api` subchart to `0.24.1`, which adds `jobResources` for setting requests and limits on the bootstrap Job containers.
+
 ## [0.24.0] - 2026-12-07
 
 - Update the default Hatchet image to [`v0.123.4`](https://github.com/hatchet-dev/hatchet/releases/tag/v0.123.4).
@@ -159,7 +163,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.7.0] - 2024-11-22
 
-[Unreleased]: https://github.com/hatchet-dev/hatchet-charts/compare/hatchet-ha-0.24.0...HEAD
+[Unreleased]: https://github.com/hatchet-dev/hatchet-charts/compare/hatchet-ha-0.24.1...HEAD
+[0.24.1]: https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-ha-0.24.1
 [0.24.0]: https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-ha-0.24.0
 [0.23.0]: https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-ha-0.23.0
 [0.22.0]: https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-ha-0.22.0
