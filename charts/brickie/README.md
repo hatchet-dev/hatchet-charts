@@ -82,6 +82,7 @@ This chart ships a [`values.schema.json`](https://github.com/hatchet-dev/hatchet
 | `sandbox.image` | string | `"alpine:3"` | Default sandbox image. Needs `sh` and `tar`. |
 | `sandbox.runtime` | string | `"kata"` | Runtime class for sandbox pods: `kata` (`kata-clh`), `gvisor`, `nitro` (EKS `isolated-sandbox`, set `kata-deploy.enabled: false`), `auto` (kata, gvisor, nitro, then the default runtime), `none`, or any RuntimeClass name. |
 | `sandbox.warmReplicas` | int | `2` | Ready pods each warm pool keeps. |
+| `sandbox.warmPoolTTL` | string | `24h` | Scale a pool to zero after this long without a create or connect. `0s` keeps every pool warm. |
 | `sandbox.idleTTL` | string | `"30m"` | Remove a sandbox after this long without a call. |
 | `sandbox.maxIdleTTL` | string | `"24h"` | Largest idle timeout a sandbox may ask for at create. |
 | `sandbox.maxFileBytes` | int | `2097152` | Largest file carried inside a Hatchet task; larger files go through `store`. |
