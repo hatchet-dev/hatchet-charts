@@ -9,8 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.1.6] - 2026-12-16
 
-- `sandbox.warmPoolTTL` (default `24h`): the provider scales the warm pool of an image to zero after this long without a create or connect, and warms it again on the next one. The role gains `list` on warm pools. Needs brickie 0.1.8.
-- Update the default brickie image to [`0.1.8`](https://github.com/hatchet-dev/brickie/releases/tag/v0.1.8): warm pool TTL.
+- `sandbox.warmPoolTTL` (default `24h`): the provider scales the warm pool of an image to zero after this long without a create or connect, and warms it again on the next one. The role gains `list` on warm pools. Needs brickie 0.1.9.
+- Update the default brickie image to [`0.1.9`](https://github.com/hatchet-dev/brickie/releases/tag/v0.1.9): warm pool TTL.
 
 ## [0.1.5] - 2026-11-17
 
