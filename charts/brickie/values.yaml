@@ -81,6 +81,10 @@ sandbox:
   # Ready pods each warm pool keeps. Every image the SDK asks for gets its own
   # pool on first use; the default image gets one at provider start.
   warmReplicas: 2
+  # A pool nobody has created or connected a sandbox from for this long is
+  # scaled to zero. The next create or connect with that image warms it
+  # again, after one cold start. 0s keeps every pool warm forever.
+  warmPoolTTL: 24h
 
   # What the agent's own code may reach from a sandbox. The provider writes a
   # NetworkPolicy into every sandbox template, which the agent-sandbox

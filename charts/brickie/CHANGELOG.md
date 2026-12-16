@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- `sandbox.warmPoolTTL` (default `24h`): the provider scales the warm pool of an image to zero after this long without a create or connect, and warms it again on the next one. The role gains `list` and `patch` on warm pools. Needs brickie 0.1.8.
+
 ## [0.1.5] - 2026-11-17
 
 - **Behavior change:** sandbox guest kernels boot in FIPS mode. The chart installs a Kata drop-in that adds `fips=1` to the `kata-clh` kernel parameters, so `/proc/sys/crypto/fips_enabled` reads `1` in the sandbox and crypto libraries that follow it (e.g. RHEL/UBI OpenSSL) reject non-approved algorithms such as MD5. It applies to sandboxes created after kata-deploy rolls out; recycle warm pools to pick it up. Set `kata-deploy.shims.clh.dropIn` to `""` to turn it off.

@@ -59,6 +59,8 @@ spec:
               value: {{ .Values.sandbox.runtime | quote }}
             - name: BRICKIE_WARM_REPLICAS
               value: {{ .Values.sandbox.warmReplicas | quote }}
+            - name: BRICKIE_WARM_POOL_TTL
+              value: {{ .Values.sandbox.warmPoolTTL | quote }}
             - name: BRICKIE_PROVIDER_IMAGE
               value: {{ include "brickie.image" . | quote }}
             - name: BRICKIE_SANDBOX_EGRESS
