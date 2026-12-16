@@ -43,7 +43,7 @@ rules:
     verbs: ["get", "list", "create", "patch", "delete"]
   - apiGroups: ["extensions.agents.x-k8s.io"]
     resources: ["sandboxtemplates", "sandboxwarmpools"]
-    verbs: ["get", "list", "create", "update", "patch"]
+    verbs: ["get", "list", "create", "update"]
   - apiGroups: [""]
     resources: ["secrets"]
     verbs: ["create"]
